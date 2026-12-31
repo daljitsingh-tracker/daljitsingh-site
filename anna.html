@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ANNA Money, by Daljit Singh</title>
+<meta name="description" content="How Daljit Singh led product design and brand as one team at ANNA Money, from onboarding and an assistant you could talk to, to the card that miaows.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@700;800&display=swap">
+<style>
+/* Same tokens as daljitsingh.com. ANNA's own terracotta, emerald and amber appear only in the panels. */
+:root{--ink:#0c0b0b;--bg:#1d1b1c;--cream:#f8f5e6;--body:#d9d3c3;--orange:#e05a3a;--sand:#d9d4c4;--line:rgba(248,245,230,.22);--muted:#a8a294;--terra:#e9624e;--emerald:#12ad84;--display:"Inter","Helvetica Neue",Arial,sans-serif;--text:"Hanken Grotesk","Helvetica Neue",Arial,sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--body);font:17px/1.6 var(--text);padding-inline:16px;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}a:focus-visible{outline:2px solid var(--orange);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto}
+p{margin:0 0 1.1em}
+h1,h2,h3{font-family:var(--display);font-weight:800;color:var(--cream);letter-spacing:-.022em;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(2rem,4.6vw,3rem)}
+.k{font:500 13px/1.4 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 16px}
+.cap{font-size:14px;line-height:1.45;color:var(--muted);margin:12px 0 0;max-width:62ch}
+.pill{font:500 13px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;background:var(--orange);color:var(--ink);text-decoration:none;padding:15px 20px;border-radius:99px;display:inline-block;white-space:nowrap}
+section{border-top:1px dashed var(--line);padding-block:clamp(56px,8vw,96px)}
+.panel{border-radius:16px;overflow:hidden}
+.copy{max-width:62ch}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<style>
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:20px}
+.mark{font:500 13px/1.4 var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--cream);text-decoration:none;padding-block:12px}
+.hero{border-top:1px dashed var(--line);padding-block:clamp(40px,6vw,72px) 0}
+.hero .in{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:24px 48px;align-items:end;margin-bottom:40px}
+h1{font-size:clamp(2.5rem,6.4vw,4.25rem);line-height:1.02}
+.lede{font-size:19px;line-height:1.5;margin:0}
+.hero .panel{aspect-ratio:21/9}.hero .panel img{width:100%;height:100%;object-fit:cover;object-position:50% 58%}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin:40px 0 72px;padding:0}
+.facts div{border-top:2px solid var(--orange);padding-top:14px}
+.facts dt{font:800 clamp(1.7rem,3.4vw,2.5rem)/1 var(--display);letter-spacing:-.03em;color:var(--cream)}
+.facts dd{margin:8px 0 0;font-size:15px;line-height:1.4}
+@media(max-width:760px){.hero .in{grid-template-columns:minmax(0,1fr)}.hero .panel{aspect-ratio:3/2}.facts{grid-template-columns:repeat(2,minmax(0,1fr));margin-bottom:56px}}
+</style>
+<header class="top"><a class="mark" href="https://daljitsingh.com">Daljit Singh</a><a class="pill" href="#contact">Get in touch</a></header>
+
+<div class="hero">
+  <div class="in">
+    <div><p class="k">ANNA Money · 2018 to 2025</p><h1>Product and brand are one job.</h1></div>
+    <p class="lede">I co-founded ANNA, a business account for people who started a business to do something they love and found themselves doing admin instead. For seven years I led product design, brand, editorial, marketing and communications as one team, because customers never see the join.</p>
+  </div>
+  <div class="panel"><img src="media/card-bus.jpg" width="1600" height="900" alt="A red London bus carrying an ANNA advertisement that reads Tap. Miaow. Tap. Miaow. Tap. Miaow."></div>
+  <dl class="facts">
+    <div><dt>100,000+</dt><dd>customers, from a standing start</dd></div>
+    <div><dt>Around 80</dt><dd>Net Promoter Score</dd></div>
+    <div><dt>36</dt><dd>people hired over seven years</dd></div>
+    <div><dt>25</dt><dd>people in the team at its largest</dd></div>
+  </dl>
+</div>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px 64px;align-items:start}
+.two h2{margin-bottom:28px}
+.nudge{background:var(--terra);padding:clamp(28px,5vw,48px) 20px;display:grid;place-items:center}
+.msg{background:#f0f0f0;color:#4e4e4e;border-radius:28px;padding:22px 18px 20px;width:100%;max-width:340px;font:500 16px/1.45 var(--text)}
+.msg p{background:#fff;border-radius:4px 18px 18px 18px;padding:13px 16px;margin:0 0 8px;width:fit-content;max-width:94%}
+.msg ul{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:8px;justify-items:end}
+.msg li{background:#fff;color:#0b7a5c;font-weight:600;border-radius:99px;padding:11px 20px}
+.res{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:56px 0 0}
+.res div{background:var(--sand);color:var(--ink);border-radius:16px;padding:24px}
+.res dt{font:800 clamp(2.4rem,5vw,3.6rem)/1 var(--display);letter-spacing:-.04em}
+.res dd{margin:12px 0 0;font-size:16px;line-height:1.4}
+@media(max-width:760px){.two,.res{grid-template-columns:minmax(0,1fr)}.res{gap:12px}}
+</style>
+<section id="onboarding">
+  <div class="two">
+    <div class="copy">
+      <p class="k">Product · Onboarding</p>
+      <h2>Life gets in the way</h2>
+      <p>Most of ANNA's customers were one person running a whole business, and they signed up in the gaps between everything else they had to do. We had started out wanting to bring in as many of them as possible, and we had imagined someone sitting down and finishing the process in one go.</p>
+      <p>Once a quarter we invited eight to ten customers in for the day, tested features with them and heard what they liked and what they hated. What we saw was different from what we had imagined. They would begin, get halfway through and realise they needed their passport, or a job would come up and they would have to stop.</p>
+      <p>So we told people at the start what they would need and how long it would take, and we let them pause and pick it up again later. When someone stopped, we sent them a note. It said that life is busy and admin is boring, that we knew things sometimes get in the way, and that if now wasn't a good time we understood. Then it asked when they would like to be reminded. I wrote the first version of that note myself, then one of our copywriters refined it and a UI designer on the team designed the buttons.</p>
+      <p>We also made the identity check part of the conversation people were already having with ANNA, and let them choose which ID to use.</p>
+      <p>I have long been inspired by Bill Moggridge of IDEO and the way he designed, which began with watching people. A company always believes it knows how its process will go, but life gets in the way of it, and the only way to understand that is to go and look.</p>
+    </div>
+    <div>
+      <div class="panel nudge">
+        <div class="msg" role="img" aria-label="Recreated message from ANNA with three reminder buttons: in an hour, in a day, and actually, next week">
+          <p>Life is busy, admin is boring and we know things sometimes get in the way.</p>
+          <p>This is just a gentle nudge to carry on when you're ready. If now isn't a good time, don't worry, we get it.</p>
+          <p>When would you like us to remind you?</p>
+          <ul><li>In an hour</li><li>In a day</li><li>Actually, next week</li></ul>
+        </div>
+      </div>
+      <p class="cap">The nudge, recreated for this page.</p>
+    </div>
+  </div>
+  <dl class="res">
+    <div><dt>Over half</dt><dd>of the people who had paused came back after the nudge</dd></div>
+    <div><dt>2x</dt><dd>faster onboarding once the identity check was part of the chat</dd></div>
+    <div><dt>+25%</dt><dd>new customers through our digital channel within three months of adding it</dd></div>
+  </dl>
+  <p class="cap">Onboarding speed and new customer figures: <a href="https://www.miteksystems.com/press-releases/mitek-enables-anna-money-to-increase-new-customer-acquisition-by-25-in-3-months">Mitek, January 2019</a>.</p>
+</section>
+
+<style>
+.loop{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;counter-reset:n}
+.loop li{background:var(--ink);border:1px solid var(--line);border-radius:16px;padding:22px;position:relative}
+.loop b{display:block;font:800 22px/1.1 var(--display);letter-spacing:-.015em;color:var(--cream);margin-bottom:8px}
+.loop li:not(:last-child)::after{content:"";position:absolute;right:-13px;top:50%;margin-top:-7px;border:7px solid transparent;border-left:9px solid var(--orange);border-right:0;z-index:1}
+@media(max-width:760px){.loop{grid-template-columns:minmax(0,1fr)}.loop li:not(:last-child)::after{right:auto;left:28px;top:auto;bottom:-12px;margin:0;border:7px solid transparent;border-top:9px solid var(--orange);border-bottom:0}}
+</style>
+<section>
+  <p class="k">How we worked</p>
+  <h2>The tidy method</h2>
+  <ol class="loop">
+    <li><b>Identify</b>The need, the problem or the opportunity.</li>
+    <li><b>Validate</b>Check that it is a problem worth solving.</li>
+    <li><b>Experiment</b>Design it, build it and test it.</li>
+    <li><b>Learn</b>From customers and colleagues, then scale it, change it or go round again.</li>
+  </ol>
+</section>
+
+<style>.wide{margin-top:44px}</style>
+<style>.talk{background:var(--emerald)}</style>
+<section id="assistant">
+  <div class="two"><div class="copy">
+    <p class="k">Product vision · AI and people</p>
+    <h2 style="margin-bottom:28px">An assistant you could talk to</h2>
+    <p>My vision for ANNA was always more than a bank account. I wanted it to be an assistant, the colleague who comes in early after the office party, who would spot an overdue invoice, ask whether you wanted to chase it and then get on with it.</p>
+    <p>Customers ran their business account through that chat, which meant that everything ANNA did had to be said well. Most companies seemed to be using chatbots to keep people away from their staff, and I have called that the pit of despair. We wanted the opposite, so there were people in Cardiff day and night, and the software and the people spoke with the same voice.</p>
+    <p>That voice was my team's work. It had to chase an invoice politely, sort out a pile of receipts and tell someone how much tax they were likely to owe, without jargon and without making them feel stupid. By 2024 the assistant understood more than 80% of what customers were asking for, thanks to our engineers and data scientists, and when it didn't, a person took over. Talking to ANNA is still at the heart of the app today.</p>
+  </div>
+  <div>
+    <div class="panel nudge talk">
+      <div class="msg" role="img" aria-label="Example message from ANNA about an overdue invoice, with three replies: yes please, they've paid, and not yet">
+        <p>Morning. Your invoice to the café was due last Friday and it hasn't been paid yet.</p>
+        <p>Would you like me to send them a friendly reminder?</p>
+        <ul><li>Yes please</li><li>They've paid</li><li>Not yet</li></ul>
+      </div>
+    </div>
+    <p class="cap">An example of how ANNA talks to a customer, written for this page.</p>
+  </div></div>
+</section>
+
+<style>
+.market{display:flex;gap:10px;height:clamp(150px,22vw,260px)}
+.market i{flex:1;border-radius:16px;background:#111}
+.market i:nth-child(2){background:#14284b}.market i:nth-child(3){background:#b9bdc2}.market i:nth-child(4){flex:5;background:var(--terra)}
+</style>
+<section id="brand">
+  <div class="copy">
+    <p class="k">Brand · Identity to system</p>
+    <h2 style="margin-bottom:28px">From creatives to everyone</h2>
+    <p>ANNA began as a business account for creative people. I knew that world, they trusted me to bring them something useful, and I suspect nobody hates admin more than they do. Everything else in the market was black, dark blue or silver, so with Michael Wolff, NB Studio and the illustrator Alice Bowsher we went the other way, with a warm terracotta, hand-drawn animals and a voice that was open, friendly and light-hearted.</p>
+    <p>What we came to realise was that anyone starting a business feels the same way about admin. So we opened ANNA up to every kind of small business and took the brand with us, through the app, the customer service and the advertising, even as the product moved into something as serious as tax.</p>
+    <p>I carried on briefing NB Studio and working closely with them as we added new services, and by 2022 the brand had its own rules for colour, type, illustration and how each new service should be named. Investing in brand lowered our acquisition costs and lifted organic acquisition by 10 to 15%.</p>
+  </div>
+  <div class="market wide" role="img" aria-label="Three narrow blocks in black, dark blue and silver beside one wide block in ANNA's warm terracotta"><i></i><i></i><i></i><i></i></div>
+  <p class="cap">The rest of the market, and ANNA. The identity was covered by <a href="https://www.itsnicethat.com/news/anna-money-service-michael-wolff-nb-studio-alice-bowsher-graphic-design-040918">It's Nice That</a> and chosen for <a href="https://www.creativereview.co.uk/branding-for-anna-money-by-nb-studio/">Creative Review's Annual 2019</a>.</p>
+</section>
+
+<style>
+.protos{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-top:44px}
+.protos div{grid-column:span 2;aspect-ratio:4/3;background:#fff}
+.protos img{width:100%;height:100%;object-fit:cover}
+.protos .c img{object-fit:contain}
+.protos .w{grid-column:span 3;aspect-ratio:16/9}
+@media(max-width:760px){.protos{grid-template-columns:repeat(2,minmax(0,1fr))}.protos div{grid-column:span 1}.protos .w,.protos div:nth-child(3){grid-column:span 2;aspect-ratio:16/9}}
+.film{display:inline-block;color:var(--orange);font-weight:600;padding-block:10px;text-underline-offset:4px}
+</style>
+<section id="miaow">
+  <div class="copy">
+    <p class="k">Product truth · 2018</p>
+    <h2 style="margin-bottom:28px">The card that miaows</h2>
+    <p>When ANNA launched in the summer of 2018 hardly anyone had heard of us, and too many people downloaded the app without ever ordering a card. The card is the only part of a business like ours that you can hold, so we asked the design studio PSK for a hundred crazy ideas and built some of them, including one you could play like a flute.</p>
+    <p>One idea was a card that miaowed. The first versions needed a battery and a speaker, until our engineers pointed out that the app could make any sound we liked, and what had started as a joke became part of the product.</p>
+    <p>During the campaign daily card orders rose by 72% compared with October, and it was covered by The Times and WIRED. A few years later we added a woof for when you get paid.</p>
+    <a class="film" href="https://www.youtube.com/watch?v=mWXyk_bvky4">Watch the launch film</a>
+  </div>
+  <div class="protos">
+    <div class="panel c"><img src="media/card-sketches.jpg" width="900" height="835" loading="lazy" alt="Sketches of card ideas: a card with a speaker, a talking card, a rubber duck and a wormhole"></div>
+    <div class="panel"><img src="media/card-wormhole.jpg" width="1600" height="900" loading="lazy" alt="Prototype ANNA card bent round so that a hole passes through both sides"></div>
+    <div class="panel"><img src="media/card-flute.jpg" width="1600" height="900" loading="lazy" alt="Prototype debit card in the form of a slide flute, with a chip and card number"></div>
+    <div class="panel w"><img src="media/card-puzzle.jpg" width="1600" height="900" loading="lazy" alt="A man fitting together a prototype card made of two interlocking pieces"></div>
+    <div class="panel w"><img src="media/anna-card.jpg" width="696" height="506" loading="lazy" alt="Two hands holding the finished white ANNA debit card with its drawing of a cat" style="object-position:50% 45%"></div>
+  </div>
+  <p class="cap">Sketches and prototypes made with PSK, and the finished card. Card order figures are ANNA's own, from November 2018.</p>
+</section>
+
+
+<style>
+.end{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 64px}
+.end p{margin:16px 0 24px}
+.addr{font:500 16px/1.4 var(--mono);color:var(--cream);overflow-wrap:anywhere;user-select:all}
+.end dl{margin:0;display:grid;gap:14px}.end dt{color:var(--muted);font-size:15px}.end dd{margin:0;color:var(--cream)}
+@media(max-width:760px){.end{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="contact" class="end">
+  <div>
+    <h2>Talk to me.</h2>
+    <p>Happy to walk through any of this in person.</p>
+    <p class="addr">daljit@trustsideways.com</p>
+    <a class="pill" href="https://daljitsingh.com">See the rest of my work</a>
+  </div>
+  <dl>
+    <div><dt>Identity</dt><dd>Michael Wolff, NB Studio and Alice Bowsher</dd></div>
+    <div><dt>Card prototypes</dt><dd>PSK</dd></div>
+    <div><dt>Identity checks</dt><dd>Mitek</dd></div>
+    <div><dt>Everything else</dt><dd>ANNA's design, editorial, marketing, engineering and data science teams, and the people in Cardiff</dd></div>
+  </dl>
+</section>
+
+</div>
+<style id="stone">
+/* Stone theme: overrides the dark tokens above. Art panels keep their own colours. */
+:root{color-scheme:light;--bg:#e4e1da;--cream:#0c0b0b;--body:#35312d;--muted:#5f5a53;--line:rgba(12,11,11,.3);--deep:#a03417;--card:#f6f5f2;--key:#0c0b0b}
+.art,.debit{--cream:#f8f5e6;--line:rgba(248,245,230,.22);--body:#d9d3c3}
+.art.sand{background:#c9c3b3}
+.link,.film,.copy a[style]{color:var(--deep)!important}
+.loop li{background:var(--card);border-color:transparent}
+.res div{background:var(--card)}
+/* Keylines under headlines */
+h1,h2,.card h3{border-bottom:1px solid var(--key)}
+h1{padding-bottom:.32em}
+h2{padding-bottom:.42em}
+.card h3{padding-bottom:12px}
+</style>
+</body>
+</html>

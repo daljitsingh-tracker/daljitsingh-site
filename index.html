@@ -233,6 +233,7 @@ button.link { background: none; border: 0; padding: 4px 0; cursor: pointer; }
     <p class="eyebrow">Daljit Singh · London</p>
     <h1>Ideas you can stand in front of.</h1>
     <p class="lede">I am a founder and creative leader, and I am excited to be working at a moment when new AI tools let me bring so much to life so quickly. Anything feels possible, and what I care about most is original thought and getting the best out of creative people. I have built an agency and a brand from nothing, chosen and directed outside agencies and studios from both sides of the table, and led teams who use AI as an everyday tool. The work I love best is physical: a tank of 150 ringing phones, a tree that grows when you speak to it, a debit card that miaows.</p>
+    <p class="feature"><a class="link" href="anna.html">New: product and brand as one job at ANNA Money →</a></p>
   </section>
 
   <p class="section-label">Selected work</p>
@@ -314,7 +315,7 @@ button.link { background: none; border: 0; padding: 4px 0; cursor: pointer; }
       </div>
       <p class="kicker">AI · Sideways</p>
       <h3>Trust Signal Read</h3>
-      <p class="copy">An AI tool that scores customer communications against our Seven Trust Signals, quotes the evidence and rewrites the most damaging sentence. We use it live in client pitches.</p>
+      <p class="copy">An AI tool that scores customer communications against our Seven Trust Signals, quotes the evidence and rewrites the most damaging sentence. We built it as a demonstration tool.</p>
     </article>
 
     <article class="card">
@@ -571,5 +572,22 @@ button.link { background: none; border: 0; padding: 4px 0; cursor: pointer; }
 })();
 </script>
 
+<style id="stone">
+/* Stone theme: overrides the dark tokens above. Art panels keep their own colours. */
+:root{color-scheme:light;--bg:#e4e1da;--cream:#0c0b0b;--body:#35312d;--muted:#5f5a53;--line:rgba(12,11,11,.3);--deep:#a03417;--card:#f6f5f2;--key:#0c0b0b}
+.art,.debit{--cream:#f8f5e6;--line:rgba(248,245,230,.22);--body:#d9d3c3}
+.art.sand{background:#c9c3b3}
+.link,.film,.copy a[style]{color:var(--deep)!important}
+.draft{background:var(--ink);color:#fff}
+.loop li{background:var(--card);border-color:transparent}
+.res div{background:var(--card)}
+/* Keylines under headlines */
+h1,h2,.card h3{border-bottom:1px solid var(--key)}
+h1{padding-bottom:.32em}
+h2{padding-bottom:.42em}
+.card h3{padding-bottom:12px}
+.feature{margin:20px 0 0}
+.feature .link{font-size:14px;display:inline-block;padding-block:10px;line-height:1.5}
+</style>
 </body>
 </html>
