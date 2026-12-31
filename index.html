@@ -232,6 +232,15 @@ button.link { background: none; border: 0; padding: 4px 0; cursor: pointer; }
   <section class="hero">
     <p class="eyebrow">Daljit Singh · London</p>
     <h1>Ideas you can stand in front of.</h1>
+    <ol class="career" aria-label="Career so far, from 1996 to now">
+      <li><span class="yr">1996</span><b>Digit</b><span>Founder</span><span class="nt">100+ people, sold to WPP</span></li>
+      <li><span class="yr">2010</span><b>Conran Singh</b><span>Co-founder</span><span class="nt">with Sir Terence Conran</span></li>
+      <li><span class="yr">2012</span><b>The Happiness Company</b><span>Founder</span><span class="nt">Independent consultancy</span></li>
+      <li><span class="yr">2015</span><b>Fjord</b><span>Design strategy lead, EMEA</span><span class="nt">Five studios</span></li>
+      <li><span class="yr">2018</span><b><a href="anna.html">ANNA Money</a></b><span>Co-founder</span><span class="nt">100,000+ customers</span></li>
+      <li><span class="yr">2025</span><b>Exactly.ai</b><span>Head of Brand</span><span class="nt">Ethical AI for images</span></li>
+      <li><span class="yr">Now</span><b>Sideways</b><span>Co-founder</span><span class="nt">Designing for trustworthiness</span></li>
+    </ol>
     <p class="lede">I am a founder and creative leader, and I am excited to be working at a moment when new AI tools let me bring so much to life so quickly. Anything feels possible, and what I care about most is original thought and getting the best out of creative people. I have built an agency and a brand from nothing, chosen and directed outside agencies and studios from both sides of the table, and led teams who use AI as an everyday tool. The work I love best is physical: a tank of 150 ringing phones, a tree that grows when you speak to it, a debit card that miaows.</p>
     <p class="feature"><a class="link" href="anna.html">New: product and brand as one job at ANNA Money →</a></p>
   </section>
@@ -588,6 +597,28 @@ h2{padding-bottom:.42em}
 .card h3{padding-bottom:12px}
 .feature{margin:20px 0 0}
 .feature .link{font-size:14px;display:inline-block;padding-block:10px;line-height:1.5}
+/* Career line: the rule under the headline becomes an arrow */
+.hero h1{border-bottom:0;padding-bottom:0;margin-bottom:36px}
+.career{list-style:none;margin:0 0 40px;padding:26px 18px 0 0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:0 18px;position:relative}
+.career::before{content:"";position:absolute;left:0;right:3px;top:5px;height:2px;background:var(--key);transform-origin:0 50%}
+.career::after{content:"";position:absolute;right:2px;top:1px;width:8px;height:8px;border:solid var(--key);border-width:2px 2px 0 0;transform:rotate(45deg)}
+.career li{position:relative;display:flex;flex-direction:column;font-size:14px;line-height:1.4;color:var(--body);text-wrap:balance}
+.career li::before{content:"";position:absolute;left:0;top:-26px;width:12px;height:12px;border-radius:50%;background:var(--key)}
+.career li:last-child::before{background:var(--orange)}
+.career .yr{font:500 12px/1.4 var(--mono);letter-spacing:.08em;color:var(--muted)}
+.career b{font:800 17px/1.2 var(--display);letter-spacing:-.015em;color:var(--cream);margin:3px 0 5px}
+.career b a{text-decoration-thickness:1px;text-underline-offset:3px}
+.career .nt{color:var(--muted)}
+@media(prefers-reduced-motion:no-preference){.career::before{animation:draw 1.1s ease-out both}.career::after{animation:tip .2s 1s both}@keyframes draw{from{transform:scaleX(0)}}@keyframes tip{from{opacity:0}}}
+@media(max-width:900px){
+.career{grid-template-columns:minmax(0,1fr);gap:16px;padding:0 0 26px 28px}
+.career::before{left:5px;right:auto;top:6px;bottom:3px;width:2px;height:auto;transform-origin:50% 0}
+.career::after{left:2px;right:auto;top:auto;bottom:2px;transform:rotate(135deg)}
+.career li{display:grid;grid-template-columns:44px minmax(0,1fr);column-gap:10px;align-items:baseline}
+.career li::before{left:-28px;top:4px}
+.career li>:not(.yr){grid-column:2}.career b{margin:0}.career .nt{display:none}
+@keyframes draw{from{transform:scaleY(0)}}
+}
 </style>
 </body>
 </html>
