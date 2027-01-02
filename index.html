@@ -174,10 +174,10 @@ button.link { background: none; border: 0; padding: 4px 0; cursor: pointer; }
 .pix rect, .tree text, .frames rect { transform-box: fill-box; transform-origin: center; }
 
 @media (prefers-reduced-motion: no-preference) {
-  .grid > .card:nth-child(1) .chip { animation: k-pop 6s ease-in-out infinite both; }
-  .grid > .card:nth-child(2) .chip { animation: k-rise 6s ease-out infinite both; }
-  .grid > .card:nth-child(3) .chip { animation: k-rise 6s ease-out infinite both; }
-  .grid > .card:nth-child(4) .chip { animation: k-rise 6s ease-out infinite both; }
+  .wrap .card.c1 .chip { animation: k-pop 6s ease-in-out infinite both; }
+  .wrap .card.c2 .chip { animation: k-rise 6s ease-out infinite both; }
+  .wrap .card.c3 .chip { animation: k-rise 6s ease-out infinite both; }
+  .wrap .card.c4 .chip { animation: k-rise 6s ease-out infinite both; }
   .chips .chip:nth-child(1), .stack .chip:nth-child(1) { animation-delay: 0s; }
   .chips .chip:nth-child(2), .stack .chip:nth-child(2) { animation-delay: 0.3s; }
   .chips .chip:nth-child(3), .stack .chip:nth-child(3) { animation-delay: 0.6s; }
@@ -198,7 +198,7 @@ button.link { background: none; border: 0; padding: 4px 0; cursor: pointer; }
   .frames rect:nth-child(2) { animation-delay: 0.5s; } .frames rect:nth-child(3) { animation-delay: 1s; }
   .frames path { transform-box: fill-box; transform-origin: left center; animation: k-grow 6s ease-out infinite both; animation-delay: 1.2s; }
 
-  .grid > .card:nth-child(8) .tag { animation: k-rise 6s ease-out infinite both; animation-delay: 0.6s; }
+  .wrap .card.c8 .tag { animation: k-rise 6s ease-out infinite both; animation-delay: 0.6s; }
 
   .nine span { animation: k-flash 3.6s ease-out infinite; }
   .nine span:nth-child(2) { animation-delay: 0.15s; } .nine span:nth-child(3) { animation-delay: 0.3s; }
@@ -219,7 +219,7 @@ button.link { background: none; border: 0; padding: 4px 0; cursor: pointer; }
   .nose .glow-r { animation: k-glow-b 3s ease-in-out infinite; }
 
   .w { animation: k-rise 6s ease-out infinite both; animation-delay: calc(var(--i) * 0.3s); }
-  .grid > .card:nth-child(14) .tag { animation: k-rise 6s ease-out infinite both; animation-delay: 1.9s; }
+  .wrap .card.c14 .tag { animation: k-rise 6s ease-out infinite both; animation-delay: 1.9s; }
 }
 </style>
 
@@ -233,7 +233,7 @@ button.link { background: none; border: 0; padding: 4px 0; cursor: pointer; }
     <p class="eyebrow">Daljit Singh · London</p>
     <h1>Product and brand are one job.</h1>
     <ol class="career" aria-label="Career so far, from 1996 to now">
-      <li><span class="yr">1996</span><b>Digit</b><span>Founder</span><span class="nt">100+ people, sold to WPP</span></li>
+      <li><span class="yr">1996</span><b><a href="#digit">Digit</a></b><span>Founder</span><span class="nt">100+ people, sold to WPP</span></li>
       <li><span class="yr">2010</span><b>Conran Singh</b><span>Co-founder</span><span class="nt">with Sir Terence Conran</span></li>
       <li><span class="yr">2012</span><b>The Happiness Company</b><span>Founder</span><span class="nt">Independent consultancy</span></li>
       <li><span class="yr">2015</span><b>Fjord</b><span>Design strategy lead, EMEA</span><span class="nt">Five studios</span></li>
@@ -246,100 +246,98 @@ button.link { background: none; border: 0; padding: 4px 0; cursor: pointer; }
     <p class="feature"><a class="link" href="anna.html">New: see how that worked at ANNA Money →</a></p>
   </section>
 
-  <p class="section-label">Selected work</p>
-
-  <div class="grid">
-
-    <article class="card">
-      <div class="art sand reveal" tabindex="0" role="button" aria-pressed="false" aria-label="Show two magazine covers from 2001 featuring Digit">
-        <div class="draw">
-        <div class="tally">
-          <span class="years">1996 to 2010</span>
-          <div class="chips tag">
-            <span class="chip ink">D&amp;AD Black Pencil</span>
-            <span class="chip ink">2 BAFTAs</span>
-            <span class="chip ink">Clios</span>
-            <span class="chip ink">Cyber Lion</span>
-          </div>
+  <section class="lead" id="digit" aria-labelledby="digit-label">
+    <article class="card wide c1">
+      <div class="split chapter">
+      <div class="art sand press two">
+          <img src="media/press-designweek.jpg" alt="Design Week cover, 2 March 2001, four people from Digit on a rooftop under the headline Digit on the pulse" width="800" height="990" loading="lazy">
+          <img src="media/press-nmc.jpg" alt="New Media Creative cover, February 2001, a close portrait of Daljit Singh under the headline Can you Digit?" width="800" height="1030" loading="lazy">
         </div>
-      </div>
-        <div class="real duo">
-          <img src="media/digit-designweek.jpg" alt="Design Week cover, 2 March 2001, four people from Digit on a rooftop under the headline Digit on the pulse" style="object-position:50% 30%" width="520" height="460" loading="lazy">
-          <img src="media/digit-nmc.jpg" alt="New Media Creative cover, February 2001, a close portrait of Daljit Singh under the headline Can you Digit?" style="object-position:55% 30%" width="520" height="460" loading="lazy">
-        </div>
-        <span class="hint"></span>
-      </div>
-      <p class="kicker">Agency · Founder</p>
-      <h3>Digit</h3>
-      <p class="copy">Founded the agency, grew it past 100 people and sold it to WPP in 2005. A design-led R&amp;D programme fed the work, from the first 3D website for MTV2 to campaigns for Coca-Cola, Nokia, the BBC and the National Gallery. I hired as readily from theatre, print and film as from digital, and asked only that everyone could draw, because an idea you cannot sketch is very hard to share with a team.</p>
-      <p class="copy">The work reached the covers of Design Week and New Media Creative and a Creative Review feature, and MTV2 won Best of Show at the Design Week Awards.</p>
-    </article>
-
-    <article class="card">
-      <div class="art cream reveal" tabindex="0" role="button" aria-pressed="false" aria-label="Show a photograph of a Fjord workshop">
-        <div class="draw">
         <div>
-          <p class="big" style="font-size: clamp(2.4rem, 6vw, 3.1rem); margin-bottom: 16px;">5 studios.</p>
-          <div class="chips tag">
-            <span class="chip ink">London</span>
-            <span class="chip ink">Berlin</span>
-            <span class="chip ink">Istanbul</span>
-            <span class="chip ink">Madrid</span>
-            <span class="chip ink">Dubai</span>
-          </div>
+          <p class="kicker">Agency · Founder · 1996 to 2010</p>
+          <h2 id="digit-label">Digit</h2>
+          <p class="copy">One of the studios that shaped interactive design in Britain. I founded it, grew it past 100 people and sold it to WPP in 2005. A design-led R&amp;D programme fed the work, from the first 3D website for MTV2 to campaigns for Coca-Cola, Nokia, the BBC and the National Gallery. I hired as readily from theatre, print and film as from digital, and asked only that everyone could draw, because an idea you cannot sketch is very hard to share with a team.</p>
+          <div class="chips tag"><span class="chip ink">D&amp;AD Black Pencil</span><span class="chip ink">2 BAFTAs</span><span class="chip ink">Clios</span><span class="chip ink">Cyber Lion</span></div>
         </div>
-        </div>
-        <div class="real"><img src="media/fjord.jpg" alt="A Fjord workshop: six people stand in front of a whiteboard covered in sticky notes that chart the stages of a person's life" style="object-position:80% 35%" width="1400" height="485" loading="lazy"></div>
-        <span class="hint"></span>
       </div>
-      <p class="kicker">Strategy · Fjord, Accenture · 2015 to 2017</p>
-      <h3>One region, one strategy</h3>
-      <p class="copy">Led design strategy across Fjord's EMEA studios for Audi, HSBC, Microsoft and Etisalat, and led new business pitches by assembling teams from different studios and markets.</p>
+    </article>
+
+    <article class="card wide book">
+      <div class="art press spread">
+        <img src="media/book-cover.jpg" width="1000" height="1275" alt="The red cover of Eight Decades of British Design, Design Council, 1944 to Today" loading="lazy">
+        <img src="media/book-aquarium.jpg" width="1200" height="1130" alt="The page of the book that opens with a photograph of the Digital Aquarium: phones hanging on wires, some lit up, with two people looking in from outside" loading="lazy">
+      </div>
+      <div class="split">
+        <div>
+          <p class="kicker">In print · Design Council · 2025</p>
+          <h3>Eight Decades of British Design</h3>
+        </div>
+        <div>
+          <blockquote>The ‘rock stars’ of a burst of digital design groups.</blockquote>
+          <p class="copy">That is how Lynda Relph-Knight, who edited Design Week through those years, describes Simon Waterfall and me in the Design Council's history of British design. The Digital Aquarium is pictured on the facing page.</p>
+        </div>
+      </div>
+    </article>
+
+    <p class="section-label">Digital products</p>
+
+    <article class="card wide">
+      <div class="shots four">
+        <img src="media/mtv2-1.jpg" width="1492" height="788" alt="The MTV2 home page: stacked three-dimensional blocks in blue, pink and yellow labelled MTV2 info, playlist and schedules, create and community">
+        <img src="media/mtv2-2.jpg" width="1492" height="788" alt="" loading="lazy">
+        <img src="media/mtv2-3.jpg" width="1492" height="788" alt="" loading="lazy">
+        <img src="media/mtv2-4.jpg" width="1492" height="788" alt="" loading="lazy">
+      </div>
+      <div class="split">
+        <div>
+          <p class="kicker">Website · 2000 · BAFTA winner</p>
+          <h3>MTV2</h3>
+        </div>
+        <div>
+          <p class="copy">MTV2 gave over hours of its schedule to playlists made by the people watching. They built them on this site, in a landscape of blocks we drew frame by frame, and then saw them go out on television. It needed secure profiles, a live feed from the channel and somewhere for viewers to say what they loved and hated, before anyone called that social media. The site won a BAFTA for Interface Design and was later exhibited among 28 landmark websites, alongside the first one ever made. Our work for MTV2 won Best of Show at the Design Week Awards.</p>
+          <a class="link" href="https://www.selflux.com/project/MTV2">See the site working, on Selflux →</a>
+        </div>
+      </div>
     </article>
 
     <article class="card">
-      <div class="art olive">
-        <div class="stack tag">
-          <span class="chip fill">Michael Wolff</span>
-          <span class="chip fill">NB Studio</span>
-          <span class="chip fill">ustwo</span>
-          <span class="chip fill">Fjord</span>
-        </div>
+      <div class="shots three">
+        <img src="media/habitat-1.jpg" width="1248" height="693" alt="The Habitat website: a living room you could explore, with a sofa named and priced where it stands" loading="lazy">
+        <img src="media/habitat-2.jpg" width="1248" height="693" alt="" loading="lazy">
+        <img src="media/habitat-3.jpg" width="1248" height="693" alt="" loading="lazy">
       </div>
-      <p class="kicker">Partners · Choosing and directing</p>
-      <h3>Working with outside talent</h3>
-      <p class="copy">Directed ANNA's identity with Michael Wolff and NB Studio, and at Tochka wrote the briefs and ran the pitch that brought in ustwo, Fjord and independent designers. I have been the agency and the client, so I know good direction from both sides.</p>
+      <p class="kicker">Online shop · 2002 · BAFTA winner</p>
+      <h3>Habitat</h3>
+      <p class="copy">Most online shops were lists in 2002. For Habitat we let people look around a room and pick out what they liked, save it, search for it by name or catalogue number and check out with something as large as a sofa. It worked in several European languages, and even the waiting was filled with small animations, so that it always felt like Habitat. It won our second BAFTA for Interface Design.</p>
     </article>
 
     <article class="card">
-      <div class="art dark">
-        <div class="chips tag">
-          <span class="chip">Clarity</span>
-          <span class="chip">Honesty</span>
-          <span class="chip">Reliability</span>
-          <span class="chip">Fairness</span>
-          <span class="chip">Care</span>
-          <span class="chip">Friction</span>
-          <span class="chip" style="border-color: var(--orange); color: var(--orange);">Consistency</span>
-        </div>
+      <div class="shots">
+        <img src="media/stella.jpg" width="1248" height="693" alt="Stella McCartney's first website: her name in dotted letters above a strip of black cloth and lace, on a cream page" loading="lazy">
       </div>
-      <p class="kicker">AI · Sideways</p>
-      <h3>Trust Signal Read</h3>
-      <p class="copy">An AI tool that scores customer communications against our Seven Trust Signals, quotes the evidence and rewrites the most damaging sentence. We built it as a demonstration tool.</p>
+      <p class="kicker">Brand website · 2002</p>
+      <h3>Stella McCartney</h3>
+      <p class="copy">This was the first website for her own label, made soon after she launched it with the Gucci Group. We kept it spare so that the clothes came first, along with what she believed about fashion and sustainability.</p>
     </article>
 
-    <article class="card">
+    <p class="thanks">Images from <a href="https://www.selflux.com/">Selflux</a>, the archive kept by Nick Cristea, Digit's design director.</p>
+
+    <p class="section-label">Installations and exhibitions</p>
+
+    <div class="grid full">
+
+    <article class="card c5">
       <div class="art dark reveal" tabindex="0" role="button" aria-pressed="false" aria-label="Show the photograph of the Digital Aquarium">
         <div class="draw"><div class="phones" id="phones" aria-hidden="true"></div></div>
         <div class="real"><img src="media/aquarium.jpg" alt="Phones hanging on cables inside a glass tank on a London riverside at night, with Tower Bridge behind" width="500" height="373" loading="lazy"></div>
         <span class="hint"></span>
       </div>
-      <p class="kicker">Installation · Design Museum · c. 2004</p>
+      <p class="kicker">Installation · Design Museum · 2002</p>
       <h3>The Digital Aquarium</h3>
       <p class="copy">I borrowed 150 phones from Motorola and hung them in a tank. Visitors called a number on the outside and the phones rang and lit up in staggered order, so the calls swam across the tank like a school of fish. It stood outside the Design Museum in London and was the first installation of its kind.</p>
     </article>
 
-    <article class="card">
+    <article class="card c6">
       <div class="art olive reveal" tabindex="0" role="button" aria-pressed="false" aria-label="Show photographs of the Typographic Tree">
         <div class="draw">
           <svg class="tree" viewBox="0 0 200 150" aria-hidden="true">
@@ -361,12 +359,12 @@ button.link { background: none; border: 0; padding: 4px 0; cursor: pointer; }
         </div>
         <span class="hint"></span>
       </div>
-      <p class="kicker">Installation · ICA, London · c. 2003</p>
+      <p class="kicker">Installation · ICA, London · 2001</p>
       <h3>The Typographic Tree</h3>
       <p class="copy">Visitors spoke into a microphone in the trunk of a life-size projected tree and their voices made it grow, twist and contort. Louder, sharper sounds made flowers bloom or startled creatures in the distance. It was shown at the ICA in London, part of Digit's own R&amp;D.</p>
     </article>
 
-    <article class="card">
+    <article class="card c7">
       <div class="art orange reveal" id="gt-art" tabindex="0" role="button" aria-pressed="false" aria-label="Show the photograph of the Grand Tour">
         <div class="draw">
           <svg class="frames" viewBox="0 0 220 140" aria-hidden="true">
@@ -388,7 +386,7 @@ button.link { background: none; border: 0; padding: 4px 0; cursor: pointer; }
       <button class="link" type="button" id="gt-play">Play the film →</button>
     </article>
 
-    <article class="card">
+    <article class="card c8">
       <div class="art cream reveal" tabindex="0" role="button" aria-pressed="false" aria-label="Show the film of people spraying digital graffiti">
         <div class="draw">
           <div class="stack">
@@ -399,12 +397,12 @@ button.link { background: none; border: 0; padding: 4px 0; cursor: pointer; }
         <div class="real"><img src="media/motoglyph.gif" alt="Dizzee Rascal spraying glowing green letters onto a dark glass wall" width="360" height="295" loading="lazy"></div>
         <span class="hint"></span>
       </div>
-      <p class="kicker">Interactive · Motorola · 2008</p>
+      <p class="kicker">Interactive · Motorola · 2004</p>
       <h3>Motoglyph</h3>
       <p class="copy">More than 500,000 people made their own ringtones by digitally spraying on glass, among them Dizzee Rascal, seen here at the Miami Music Conference. It was the first of its kind, made for Motorola, and we then licensed it to Motorola, who used it around the world.</p>
     </article>
 
-    <article class="card">
+    <article class="card c9">
       <div class="art sand reveal" tabindex="0" role="button" aria-pressed="false" aria-label="Show the photograph of the Cyber-shot booth">
         <div class="draw">
           <div class="nine" aria-hidden="true">
@@ -421,18 +419,14 @@ button.link { background: none; border: 0; padding: 4px 0; cursor: pointer; }
       <p class="copy">The phone took nine photos in rapid succession and needed a simple, memorable way to show why that mattered. Years of R&amp;D meant we could design, program and build the whole interactive experience from the ground up. We made it with MediaEdge:CIA, part of WPP, and it appeared in main train stations across Europe, including London Victoria.</p>
     </article>
 
-    <article class="card">
-      <div class="art cream reveal" tabindex="0" role="button" aria-pressed="false" aria-label="Show the Creative Review spread of Mass Games mosaics">
-        <div class="draw"><div class="stack"><svg viewBox="0 0 166 110" class="pix" aria-hidden="true" style="width:min(70%,260px)"><rect x="0" y="0" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="14" y="0" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="28" y="0" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="42" y="0" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="56" y="0" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="70" y="0" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="84" y="0" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="98" y="0" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="112" y="0" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="126" y="0" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="140" y="0" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="154" y="0" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="0" y="14" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="14" y="14" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="28" y="14" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="42" y="14" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="56" y="14" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="70" y="14" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="84" y="14" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="98" y="14" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="112" y="14" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="126" y="14" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="140" y="14" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="154" y="14" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="0" y="28" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="14" y="28" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="28" y="28" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="42" y="28" width="12" height="12" rx="2" fill="#0c0b0b" opacity="1"/><rect x="56" y="28" width="12" height="12" rx="2" fill="#0c0b0b" opacity="1"/><rect x="70" y="28" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="84" y="28" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="98" y="28" width="12" height="12" rx="2" fill="#0c0b0b" opacity="1"/><rect x="112" y="28" width="12" height="12" rx="2" fill="#0c0b0b" opacity="1"/><rect x="126" y="28" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="140" y="28" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="154" y="28" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="0" y="42" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="14" y="42" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="28" y="42" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="42" y="42" width="12" height="12" rx="2" fill="#0c0b0b" opacity="1"/><rect x="56" y="42" width="12" height="12" rx="2" fill="#0c0b0b" opacity="1"/><rect x="70" y="42" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="84" y="42" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="98" y="42" width="12" height="12" rx="2" fill="#0c0b0b" opacity="1"/><rect x="112" y="42" width="12" height="12" rx="2" fill="#0c0b0b" opacity="1"/><rect x="126" y="42" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="140" y="42" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="154" y="42" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="0" y="56" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="14" y="56" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="28" y="56" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="42" y="56" width="12" height="12" rx="2" fill="#0c0b0b" opacity="1"/><rect x="56" y="56" width="12" height="12" rx="2" fill="#0c0b0b" opacity="1"/><rect x="70" y="56" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="84" y="56" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="98" y="56" width="12" height="12" rx="2" fill="#0c0b0b" opacity="1"/><rect x="112" y="56" width="12" height="12" rx="2" fill="#0c0b0b" opacity="1"/><rect x="126" y="56" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="140" y="56" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="154" y="56" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="0" y="70" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="14" y="70" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="28" y="70" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="42" y="70" width="12" height="12" rx="2" fill="#0c0b0b" opacity="1"/><rect x="56" y="70" width="12" height="12" rx="2" fill="#0c0b0b" opacity="1"/><rect x="70" y="70" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="84" y="70" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="98" y="70" width="12" height="12" rx="2" fill="#0c0b0b" opacity="1"/><rect x="112" y="70" width="12" height="12" rx="2" fill="#0c0b0b" opacity="1"/><rect x="126" y="70" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="140" y="70" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="154" y="70" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="0" y="84" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="14" y="84" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="28" y="84" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="42" y="84" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="56" y="84" width="12" height="12" rx="2" fill="#0c0b0b" opacity="1"/><rect x="70" y="84" width="12" height="12" rx="2" fill="#0c0b0b" opacity="1"/><rect x="84" y="84" width="12" height="12" rx="2" fill="#0c0b0b" opacity="1"/><rect x="98" y="84" width="12" height="12" rx="2" fill="#0c0b0b" opacity="1"/><rect x="112" y="84" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="126" y="84" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="140" y="84" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="154" y="84" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="0" y="98" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="14" y="98" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="28" y="98" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="42" y="98" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="56" y="98" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="70" y="98" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="84" y="98" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="98" y="98" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="112" y="98" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="126" y="98" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="140" y="98" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="154" y="98" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/></svg><span class="tag">20,000 children, one image</span></div></div>
-        <div class="real duo"><img src="media/cr-cover.jpg" alt="Creative Review cover, January 2006, purple with a pull quote about typography as the image" style="object-position:50% 35%" width="560" height="700" loading="lazy"><img src="media/pixels.jpg" alt="Grid of photographs of North Korean Mass Games mosaics, from the Creative Review spread of January 2006" width="600" height="620" loading="lazy"></div>
-        <span class="hint"></span>
-      </div>
-      <p class="kicker">Spectacle · Creative Review, January 2006</p>
-      <h3>Night of the Human Pixels</h3>
-      <p class="copy">Tess O'Leary and I travelled to Pyongyang to see the Arirang Mass Games, where 20,000 schoolchildren turn the pages of coloured books on cue to make a mosaic across one side of the stadium, with 200,000 performers in all. Creative Review ran our photographs, a lesson in staging at a scale few brands will ever attempt.</p>
-    </article>
+    </div>
+  </section>
 
-    <article class="card">
+  <p class="section-label">More work</p>
+
+  <div class="grid">
+
+    <article class="card c11">
       <div class="art olive reveal" tabindex="0" role="button" aria-pressed="false" aria-label="Show a photograph of the ANNA debit card held in two hands">
         <div class="draw">
         <div class="debit">
@@ -450,7 +444,60 @@ button.link { background: none; border: 0; padding: 4px 0; cursor: pointer; }
       <p class="copy"><a href="https://www.youtube.com/watch?v=mWXyk_bvky4" target="_blank" rel="noopener" style="color:var(--orange);font-family:'IBM Plex Mono',monospace;font-size:.8rem;text-decoration:none">Watch the launch film →</a></p>
     </article>
 
-    <article class="card">
+    <article class="card c2">
+      <div class="art cream reveal" tabindex="0" role="button" aria-pressed="false" aria-label="Show a photograph of a Fjord workshop">
+        <div class="draw">
+        <div>
+          <p class="big" style="font-size: clamp(2.4rem, 6vw, 3.1rem); margin-bottom: 16px;">5 studios.</p>
+          <div class="chips tag">
+            <span class="chip ink">London</span>
+            <span class="chip ink">Berlin</span>
+            <span class="chip ink">Istanbul</span>
+            <span class="chip ink">Madrid</span>
+            <span class="chip ink">Dubai</span>
+          </div>
+        </div>
+        </div>
+        <div class="real"><img src="media/fjord.jpg" alt="A Fjord workshop: six people stand in front of a whiteboard covered in sticky notes that chart the stages of a person's life" style="object-position:80% 35%" width="1400" height="485" loading="lazy"></div>
+        <span class="hint"></span>
+      </div>
+      <p class="kicker">Strategy · Fjord, Accenture · 2015 to 2017</p>
+      <h3>One region, one strategy</h3>
+      <p class="copy">Led design strategy across Fjord's EMEA studios for Audi, HSBC, Microsoft and Etisalat, and led new business pitches by assembling teams from different studios and markets.</p>
+    </article>
+
+    <article class="card c3">
+      <div class="art olive">
+        <div class="stack tag">
+          <span class="chip fill">Michael Wolff</span>
+          <span class="chip fill">NB Studio</span>
+          <span class="chip fill">ustwo</span>
+          <span class="chip fill">Fjord</span>
+        </div>
+      </div>
+      <p class="kicker">Partners · Choosing and directing</p>
+      <h3>Working with outside talent</h3>
+      <p class="copy">Directed ANNA's identity with Michael Wolff and NB Studio, and at Tochka wrote the briefs and ran the pitch that brought in ustwo, Fjord and independent designers. I have been the agency and the client, so I know good direction from both sides.</p>
+    </article>
+
+    <article class="card c4">
+      <div class="art dark">
+        <div class="chips tag">
+          <span class="chip">Clarity</span>
+          <span class="chip">Honesty</span>
+          <span class="chip">Reliability</span>
+          <span class="chip">Fairness</span>
+          <span class="chip">Care</span>
+          <span class="chip">Friction</span>
+          <span class="chip" style="border-color: var(--orange); color: var(--orange);">Consistency</span>
+        </div>
+      </div>
+      <p class="kicker">AI · Sideways</p>
+      <h3>Trust Signal Read</h3>
+      <p class="copy">An AI tool that scores customer communications against our Seven Trust Signals, quotes the evidence and rewrites the most damaging sentence. We built it as a demonstration tool.</p>
+    </article>
+
+    <article class="card c12">
       <div class="art orange reveal" tabindex="0" role="button" aria-pressed="false" aria-label="Show photographs from the first Call My Bluff evening">
         <div class="draw">
         <div>
@@ -466,7 +513,7 @@ button.link { background: none; border: 0; padding: 4px 0; cursor: pointer; }
       <p class="copy">An evening for people working at the sharp edge of trust, from finance, design, risk and behaviour, with voices from well outside the usual frame. Around thirty came to the first at Diespeker Wharf, where Nicolas Roope argued that integrity is coherence across a whole system and art provenance expert Angelina Giovani-Agha showed what trust is worth when it is the entire value. Co-hosted with Hem Patel of Parallel, in a room from Tim Malbon of Made by Many.</p>
     </article>
 
-    <article class="card">
+    <article class="card c13">
       <div class="art dark reveal" tabindex="0" role="button" aria-pressed="false" aria-label="Show a concept image of the Trust Nose worn on a denim jacket">
         <div class="draw"><svg class="nose" viewBox="0 0 200 150" aria-hidden="true">
           <path d="M88 8 L112 8 L130 66 L70 66 Z" fill="#2b2829" stroke="#f8f5e6" stroke-width="2" stroke-linejoin="round"/>
@@ -483,18 +530,29 @@ button.link { background: none; border: 0; padding: 4px 0; cursor: pointer; }
       <p class="copy">A wearable nose with one nostril that glows green and one that glows red, made to turn the idea of trust into something you can wear and talk about. It began when my daughter asked why restaurants have three stars outside, and as I explained the hygiene rating she said, well, it smells okay. I am making a small number as prototypes to open conversations about what we know and what we trust.</p>
     </article>
 
-    <article class="card">
+    <article class="card c14">
       <div class="art dark reveal" tabindex="0" role="button" aria-pressed="false" aria-label="Show the Wired cover and the page carrying my column">
         <div class="draw"><div class="stack"><p class="bluff-big" style="color:var(--cream);text-align:center" aria-label="Luxury must become interactive to survive."><span aria-hidden="true"><span class="w" style="--i:0">Luxury</span> <span class="w" style="--i:1">must</span> <span class="w" style="--i:2">become</span> <span class="w" style="--i:3">interactive</span> <span class="w" style="--i:4">to</span> <span class="w" style="--i:5">survive.</span></span></p><span class="tag">Wired, July 2012</span></div></div>
-        <div class="real duo">
-          <img src="media/wired-cover.jpg" alt="Wired UK cover, July 2012, Jonathan Ive on the front of the Wired 100 issue" style="object-position:40% 30%" width="560" height="629" loading="lazy">
-          <img src="media/wired-column.jpg" alt="The Wired page carrying Daljit Singh's column Luxury must become interactive to survive" style="object-position:85% 15%" width="560" height="480" loading="lazy">
+        <div class="real press wired">
+          <img src="media/press-wired.jpg" alt="Wired UK cover, July 2012, Jonathan Ive on the front of the Wired 100 issue" width="760" height="950" loading="lazy">
+          <img src="media/press-wired-column.jpg" alt="The Wired page carrying Daljit Singh's column Luxury must become interactive to survive" width="690" height="1140" loading="lazy">
         </div>
         <span class="hint"></span>
       </div>
       <p class="kicker">Writing · Wired</p>
       <h3>Luxury must become interactive</h3>
       <p class="copy">A column for the Wired 100 issue with Jonathan Ive on the cover, arguing that luxury and technology share a craft and that the screen alone cannot hold a luxury product's value. That thinking took me to the V&amp;A as the original guest curator of its luxury exhibition, where my vision for the show was not the one carried forward, and it went on to become ORE, the technology jewellery I co-founded.</p>
+    </article>
+
+    <article class="card c10">
+      <div class="art cream reveal" tabindex="0" role="button" aria-pressed="false" aria-label="Show the Creative Review spread of Mass Games mosaics">
+        <div class="draw"><div class="stack"><svg viewBox="0 0 166 110" class="pix" aria-hidden="true" style="width:min(70%,260px)"><rect x="0" y="0" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="14" y="0" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="28" y="0" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="42" y="0" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="56" y="0" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="70" y="0" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="84" y="0" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="98" y="0" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="112" y="0" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="126" y="0" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="140" y="0" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="154" y="0" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="0" y="14" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="14" y="14" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="28" y="14" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="42" y="14" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="56" y="14" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="70" y="14" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="84" y="14" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="98" y="14" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="112" y="14" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="126" y="14" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="140" y="14" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="154" y="14" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="0" y="28" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="14" y="28" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="28" y="28" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="42" y="28" width="12" height="12" rx="2" fill="#0c0b0b" opacity="1"/><rect x="56" y="28" width="12" height="12" rx="2" fill="#0c0b0b" opacity="1"/><rect x="70" y="28" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="84" y="28" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="98" y="28" width="12" height="12" rx="2" fill="#0c0b0b" opacity="1"/><rect x="112" y="28" width="12" height="12" rx="2" fill="#0c0b0b" opacity="1"/><rect x="126" y="28" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="140" y="28" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="154" y="28" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="0" y="42" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="14" y="42" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="28" y="42" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="42" y="42" width="12" height="12" rx="2" fill="#0c0b0b" opacity="1"/><rect x="56" y="42" width="12" height="12" rx="2" fill="#0c0b0b" opacity="1"/><rect x="70" y="42" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="84" y="42" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="98" y="42" width="12" height="12" rx="2" fill="#0c0b0b" opacity="1"/><rect x="112" y="42" width="12" height="12" rx="2" fill="#0c0b0b" opacity="1"/><rect x="126" y="42" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="140" y="42" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="154" y="42" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="0" y="56" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="14" y="56" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="28" y="56" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="42" y="56" width="12" height="12" rx="2" fill="#0c0b0b" opacity="1"/><rect x="56" y="56" width="12" height="12" rx="2" fill="#0c0b0b" opacity="1"/><rect x="70" y="56" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="84" y="56" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="98" y="56" width="12" height="12" rx="2" fill="#0c0b0b" opacity="1"/><rect x="112" y="56" width="12" height="12" rx="2" fill="#0c0b0b" opacity="1"/><rect x="126" y="56" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="140" y="56" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="154" y="56" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="0" y="70" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="14" y="70" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="28" y="70" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="42" y="70" width="12" height="12" rx="2" fill="#0c0b0b" opacity="1"/><rect x="56" y="70" width="12" height="12" rx="2" fill="#0c0b0b" opacity="1"/><rect x="70" y="70" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="84" y="70" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="98" y="70" width="12" height="12" rx="2" fill="#0c0b0b" opacity="1"/><rect x="112" y="70" width="12" height="12" rx="2" fill="#0c0b0b" opacity="1"/><rect x="126" y="70" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="140" y="70" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="154" y="70" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="0" y="84" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="14" y="84" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="28" y="84" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="42" y="84" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="56" y="84" width="12" height="12" rx="2" fill="#0c0b0b" opacity="1"/><rect x="70" y="84" width="12" height="12" rx="2" fill="#0c0b0b" opacity="1"/><rect x="84" y="84" width="12" height="12" rx="2" fill="#0c0b0b" opacity="1"/><rect x="98" y="84" width="12" height="12" rx="2" fill="#0c0b0b" opacity="1"/><rect x="112" y="84" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="126" y="84" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="140" y="84" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="154" y="84" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="0" y="98" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="14" y="98" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="28" y="98" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="42" y="98" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="56" y="98" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="70" y="98" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="84" y="98" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="98" y="98" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="112" y="98" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="126" y="98" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="140" y="98" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/><rect x="154" y="98" width="12" height="12" rx="2" fill="#0c0b0b" opacity=".18"/></svg><span class="tag">20,000 children, one image</span></div></div>
+        <div class="real press two cr"><img src="media/press-cr.jpg" alt="Creative Review cover, January 2006, purple with a pull quote about typography as the image" width="860" height="900" loading="lazy"><img src="media/press-cr-spread.jpg" alt="Grid of photographs of North Korean Mass Games mosaics, from the Creative Review spread of January 2006" width="860" height="900" loading="lazy"></div>
+        <span class="hint"></span>
+      </div>
+      <p class="kicker">Spectacle · Creative Review, January 2006</p>
+      <h3>Night of the Human Pixels</h3>
+      <p class="copy">Tess O'Leary and I travelled to Pyongyang to see the Arirang Mass Games, where 20,000 schoolchildren turn the pages of coloured books on cue to make a mosaic across one side of the stadium, with 200,000 performers in all. Creative Review ran our photographs, a lesson in staging at a scale few brands will ever attempt.</p>
     </article>
 
   </div>
@@ -629,6 +687,53 @@ h2{padding-bottom:.42em}
 @media(prefers-reduced-motion:no-preference){.start{animation:tip .4s 1.1s both}.start svg{animation:nudge 1.6s 1.5s ease-in-out infinite}.start:hover svg{animation-play-state:paused}@keyframes nudge{0%,60%,100%{transform:none}30%{transform:translateY(9px)}}}
 @media(max-width:900px){.start{left:auto;right:0;bottom:auto;top:50%;transform:translateY(-50%);flex-direction:row;align-items:center;gap:6px;font-size:12px}.start span{padding:0;order:2}.start svg{width:16px;height:30px;rotate:90deg;margin:-7px 8px}}
 @media(min-width:901px) and (max-width:1140px){.hero h1{font-size:54px}}
+/* Digital products: screens shown straight away, no hover */
+.lead{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px 32px;padding-bottom:40px;border-bottom:1px dashed var(--line)}
+.lead .section-label,.lead .wide,.lead .thanks{grid-column:1/-1}
+.lead .section-label{margin-bottom:-56px}
+.shots{display:grid;border-radius:16px;overflow:hidden;background:#fff}
+.shots img{grid-area:1/1;display:block;width:100%;height:auto}
+.shots img+img{opacity:0}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:14px 32px}
+.split>div{display:flex;flex-direction:column;gap:14px}
+.wide h3{font-size:40px}
+.split .copy{margin-top:4px!important}
+.thanks{margin:-16px 0 0;font-size:14px;color:var(--muted)}
+@media(prefers-reduced-motion:no-preference){
+.four img+img{animation:show4 20s infinite both}.four img:nth-child(3){animation-delay:5s}.four img:nth-child(4){animation-delay:10s}
+.three img+img{animation:show3 15s infinite both}.three img:nth-child(3){animation-delay:5s}
+.shots:hover img{animation-play-state:paused}
+@keyframes show4{0%,20%{opacity:0}25%,45%{opacity:1}50%,100%{opacity:0}}
+@keyframes show3{0%,28%{opacity:0}33%,61%{opacity:1}66%,100%{opacity:0}}
+}
+@media(max-width:760px){.lead,.split{grid-template-columns:minmax(0,1fr)}.lead{gap:44px}.lead .section-label{margin-bottom:-44px}.wide h3{font-size:32px}}
+.lead{padding-top:72px;padding-bottom:0}
+.chapter{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:center}
+.chapter h2{font-size:clamp(2.75rem,7vw,4.25rem);letter-spacing:-.025em;line-height:1;margin:0;padding-bottom:.22em;color:var(--cream)}
+.chapter .copy{font-size:17px!important}
+.lead .full{grid-column:1/-1;padding-bottom:64px}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(max-width:760px){.chapter{grid-template-columns:minmax(0,1fr)}.lead{padding-top:48px}}
+/* Magazines and books shown whole, as objects on a panel */
+.press{padding:0}
+.press img{display:block;height:auto;width:auto;object-fit:fill;border-radius:2px;box-shadow:0 1px 1px rgba(12,11,11,.25),0 6px 12px rgba(12,11,11,.18),0 22px 36px -10px rgba(12,11,11,.42)}
+.press.two,.split>.press.two{display:flex;flex-direction:row;align-items:center;justify-content:center;gap:5%}
+.press.two img{width:41.5%}
+.real.press{background:#c9c3b3}
+.real.press.cr{background:#e9e4d2}
+.real.press.cr img{width:43%}
+.real.press.wired{background:#d9d3c3}
+.real.press.wired img{position:absolute}
+.real.press.wired img:first-child{width:47%;left:8%;top:0;border-radius:0 0 2px 2px}
+.real.press.wired img:last-child{width:33%;right:7%;top:27.5%;border-radius:2px 2px 0 0}
+.press.spread{display:block;aspect-ratio:2.15;background:#c9c3b3}
+.press.spread img{position:absolute}
+.press.spread img:first-child{width:28%;left:9%;top:50%;transform:translateY(-50%);border-radius:2px 5px 5px 2px}
+.press.spread img:last-child{width:45%;right:9%;top:11.5%}
+.chapter .chips{margin-top:6px}
+.book blockquote{margin:0;font:800 32px/1.15 var(--display);letter-spacing:-.02em;color:var(--cream);text-wrap:balance}
+@media(max-width:760px){.press.spread{aspect-ratio:1.75}.press.spread img:first-child{width:32%;left:6%}.press.spread img:last-child{width:51%;right:5%;top:17%}.book blockquote{font-size:25px}}
 </style>
 </body>
 </html>
